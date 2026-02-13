@@ -4,7 +4,7 @@
 **Student Number:** 041169204  
 **Course Code:** CST8917 - Serverless Applications  
 **Assignment:** Assignment 1  
-**Date:** 
+**Date:** 13 Feb 2026
 
 ---
 
